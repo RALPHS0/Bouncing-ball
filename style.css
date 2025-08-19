@@ -1,0 +1,66 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #42445A;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: cursive;
+}
+
+.basketball{
+  position: absolute;
+  width: 20vh;
+  height: 20vh;
+  border-radius: 50%;
+  background-color: #E07D23;
+  overflow: hidden;
+  border: 5px solid black;
+  animation: bounce .5s cubic-bezier(.8, -.5, .2, 1.4) infinite alternate;
+}
+
+.line{
+  position: absolute;
+  width: 3%;
+  height: 100%;
+  background-color: black;
+  left: 49%;
+}
+
+.line2{
+  position: absolute;
+  width: 3%;
+  height: 100%;
+  background-color: black;
+  left: 49%;
+  transform: rotate(90deg);
+}
+
+.demi1{
+  position: absolute;
+  background-color: transparent;
+  border: 10px solid black;
+  width: 80%;
+  height: 80%;
+  left: 70%;
+  top: 10%;
+  border-radius: 50%;
+}
+
+.demi2{
+  position: absolute;
+  background-color: transparent;
+  border: 10px solid black;
+  width: 80%;
+  height: 80%;
+  left: -50%;
+  top: 10%;
+  border-radius: 50%;
+}
+
+@keyframes bounce{
+  100%{
+    transform: translate3d(0, 100px, 0)
+    scale3d(1.05, 0.95, 1);
+  }
+}
